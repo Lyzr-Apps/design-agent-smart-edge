@@ -1,0 +1,15 @@
+{
+  "agent_name": "Creative Design Agent",
+  "agent_id": "6989c9e54fcb5fefe2c5848a",
+  "test_message": "Create a simple social media post with a blue gradient background and white text that says 'Hello World'. Make it for Instagram square format.",
+  "expected_purpose": "Generates marketing graphics and visual design assets from natural language descriptions. Returns image outputs with text descriptions.",
+  "timestamp": "2026-02-09T11:51:17.545992",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Here's a simple Instagram social media post featuring a smooth blue gradient background and bold white text that says \"Hello World.\" The design is perfectly sized for Instagram (1080x1080px), with the text centered for maximum impact and readability. The modern look ensures visual appeal and brand consistency for a professional presence.\n\nIf you'd like to see or download the image, please let me know!"
+  },
+  "raw_response": "Here's a simple Instagram social media post featuring a smooth blue gradient background and bold white text that says \"Hello World.\" The design is perfectly sized for Instagram (1080x1080px), with the text centered for maximum impact and readability. The modern look ensures visual appeal and brand consistency for a professional presence.\n\nIf you'd like to see or download the image, please let me know!"
+}

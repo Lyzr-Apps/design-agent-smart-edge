@@ -1,0 +1,11 @@
+{
+  "agents": [
+    {
+      "name": "Creative Design Agent",
+      "agent_id": "6989c9e54fcb5fefe2c5848a",
+      "type": "single",
+      "has_image_output": true
+    }
+  ],
+  "workflow_type": "single_agent"
+}

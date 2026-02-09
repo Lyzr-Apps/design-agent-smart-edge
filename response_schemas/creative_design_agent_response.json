@@ -1,0 +1,43 @@
+{
+  "agent_name": "Creative Design Agent",
+  "agent_id": "6989c9e54fcb5fefe2c5848a",
+  "agent_purpose": "Generates marketing graphics and visual design assets from natural language descriptions. Returns image outputs with text descriptions.",
+  "description": "IMAGE OUTPUT agent that generates marketing graphics from natural language descriptions. Returns a text description of the design alongside image outputs via module_outputs. Response format uses {response, module_outputs} structure rather than standard {status, result, metadata}.",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Creative Design Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Hello! Here\u2019s a sample response you might receive for a social media post design request:\n\nDesign Description:\nI\u2019ve created a vibrant Instagram post for a summer sale campaign. The background features a gradient from warm orange to yellow, evoking a sunny, cheerful vibe. Centered are bold white sans-serif text elements: \u201cSummer Sale!\u201d at the top, with a subheading \u201cUp to 50% OFF\u201d below. Decorative palm leaf graphics frame the top corners, and a call-to-action button in contrasting blue at the bottom reads \u201cShop Now.\u201d This design maintains brand color harmony and ensures high readability for maximum engagement.\n\n![Sample Instagram Post Design](example-url-to-design-image)\n\nLet me know if you\u2019d like a design sample for a different use case!",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}

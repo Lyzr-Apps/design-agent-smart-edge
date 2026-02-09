@@ -1,0 +1,49 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Design Brief Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "creative_design_agent",
+        "type": "Agent",
+        "label": "Creative Design Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6989c9e54fcb5fefe2c5848a",
+        "config": {
+          "name": "Creative Design Agent",
+          "description": "Interprets design briefs, understands brand requirements, and generates visual assets based on natural language descriptions. Handles iteration requests and refinement feedback.",
+          "agent_role": "Creative Design Specialist",
+          "provider_id": "openai",
+          "model": "gpt-4.1",
+          "temperature": 0.7,
+          "top_p": 0.95,
+          "has_image_output": true,
+          "image_output_config": {
+            "model": "gemini/gemini-3-pro-image-preview",
+            "credential_id": "lyzr_google"
+          }
+        }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Generated Design",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "creative_design_agent"
+      },
+      {
+        "source": "creative_design_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}
